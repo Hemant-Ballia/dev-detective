@@ -126,15 +126,15 @@ function createProfileCard(data, resultType = "") {
     resultTag = `<span class="result-tag loser">Loser</span>`;
   }
 
-  let websiteHtml = `<span>No portfolio added</span>`;
+let websiteHtml = `<span>No portfolio added</span>`;
 
-  if (websiteUrl) {
-    websiteHtml = `
-      <a href="${websiteUrl}" target="_blank" rel="noopener noreferrer">
-        ${user.blog}
-      </a>
-    `;
-  }
+if (websiteUrl) {
+  websiteHtml = `
+    <a href="${websiteUrl}" target="_blank" rel="noopener noreferrer">
+      Portfolio
+    </a>
+  `;
+}
 
   return `
     <article class="profile-card ${resultType}">
