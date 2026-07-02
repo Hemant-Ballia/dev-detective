@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dev-Detective</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Dev-Detective</h1>
+
+      <div class="mode-switch">
+        <button class="mode-btn active" id="singleModeBtn" type="button">Search</button>
+        <button class="mode-btn" id="battleModeBtn" type="button">Battle Mode</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="search-section active" id="singleSearch">
+        <form class="search-form" id="searchForm">
+          <input
+            type="text"
+            id="usernameInput"
+            placeholder="Enter GitHub username"
+            autocomplete="off"
+            required
+          />
+          <button type="submit">Search</button>
+        </form>
+
+        <div class="message-box" id="statusMessage" aria-live="polite"></div>
+        <div class="profile-wrapper" id="profileResult"></div>
+        <div class="repo-wrapper" id="repoResult"></div>
+      </section>
+
+      <section class="search-section" id="battleSearch">
+        <form class="battle-form" id="battleForm">
+          <div class="battle-inputs">
+            <input
+              type="text"
+              id="firstUserInput"
+              placeholder="First username"
+              autocomplete="off"
+              required
+            />
+
+            <span class="vs-text">VS</span>
+
+            <input
+              type="text"
+              id="secondUserInput"
+              placeholder="Second username"
+              autocomplete="off"
+              required
+            />
+          </div>
+
+          <button type="submit">Battle </button>
+        </form>
+
+        <div class="message-box" id="battleMessage" aria-live="polite"></div>
+        <div class="battle-result" id="battleResult"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Dev-Detective</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
